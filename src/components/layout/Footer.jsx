@@ -43,7 +43,7 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <Link to="/" className="flex items-center gap-2 mb-4">
               <img
-                src="/logo.png"
+                src="/logo.jpg"
                 alt="NextGenMining India logo"
                 className="w-8 h-8 rounded object-contain"
                 loading="eager"

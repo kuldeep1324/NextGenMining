@@ -25,7 +25,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3 group shrink-0">
             <img
-              src="/logo.png"
+              src="/logo.jpg"
               alt="NextGenMining India logo"
               className="w-12 h-12 p-1.5 rounded-xl object-contain bg-white shadow-sm ring-1 ring-white/10"
               loading="eager"

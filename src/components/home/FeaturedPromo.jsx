@@ -79,7 +79,7 @@ export default function FeaturedPromo() {
                 style={{ border: '1px solid rgba(255,255,255,0.06)' }}
               >
                 <img
-                  src="/antminerS21Pro.png"
+                  src="/antminerS21Pro1.jpg"
                   alt="Antminer S21 Pro Bitcoin ASIC miner"
                   className="w-full h-72 lg:h-80 object-cover"
                   loading="lazy"

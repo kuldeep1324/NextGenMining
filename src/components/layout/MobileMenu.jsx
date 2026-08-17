@@ -27,7 +27,7 @@ export default function MobileMenu({ isOpen, onClose }) {
             <div className="flex items-center justify-between p-5 border-b border-white/5">
               <Link to="/" onClick={onClose} className="flex items-center gap-2">
                 <img
-                  src="/logo.png"
+                  src="/logo.jpg"
                   alt="NextGenMining India logo"
                   className="w-12 h-12 p-1.5 rounded-xl object-contain bg-white shadow-sm ring-1 ring-white/10"
                   loading="eager"

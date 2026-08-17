@@ -107,7 +107,7 @@ export default function Hero() {
             style={{ border: '1px solid rgba(245,158,11,0.15)' }}
           >
             <img
-              src="/hero.png"
+              src="/HeroSection1.jpg"
               alt="High-performance ASIC mining hardware"
               className="w-full h-[320px] sm:h-[420px] object-cover"
               loading="eager"
